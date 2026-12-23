@@ -1,3 +1,8 @@
+rev 1.17
+--------
+26.4: Extend 26.3 datapack format to cover 26.4 as well
+26.3, 26.4: Increase default ride height to 0.9
+
 rev 1.16
 --------
 26.3: New datapack format support
